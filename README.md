@@ -1,148 +1,501 @@
 # XLarp
-# LEGAL DISCLAIMER, COPYRIGHT NOTICE & USER AGREEMENT
+# USE THE RELEASE FILE
 
-**PLEASE READ THIS NOTICE BEFORE DOWNLOADING, INSTALLING OR USING THIS SOFTWARE.**
+# xLARP — DISCLAIMER, TROUBLESHOOTING, CREDITS & LICENSE
 
-Last Updated: December 7, 2026
+**Please read this disclaimer carefully before downloading, installing, using, modifying or distributing xLarp.**
 
-## 1. Nature of This Project
+## 1. Nature of the Project
 
-Larp is an independent, unofficial software project developed to provide PC compatibility, translation and execution functionality for supported game software.
+xLarp is an independent, unofficial community-developed software project intended to provide compatibility and technical support for running a game on PC hardware and software configurations.
 
-This project is not an official product of Rockstar Games, Take-Two Interactive Software, Inc., or any of their subsidiaries, affiliates, partners or associated companies.
+xLarp is not developed, published, sponsored, approved or endorsed by Rockstar Games or Take-Two Interactive.
 
-Larp is not endorsed, sponsored, approved or affiliated with Rockstar Games or Take-Two Interactive.
+This project is not an official Rockstar Games product, PC port, release or service.
 
-All references to Grand Theft Auto VI (GTA VI), GTA 6, Rockstar Games and other third-party trademarks are made solely for identification and compatibility purposes.
+## 2. Game Files & Ownership
 
-## 2. No Game Files Included
+xLarp is intended to operate with game files obtained separately by the user.
 
-**THIS PROJECT DOES NOT DISTRIBUTE OR INCLUDE ANY GRAND THEFT AUTO VI GAME FILES.**
+Unless explicitly stated in the applicable release, xLarp does not include or grant access to GTA VI game files, executables, source code, proprietary assets, audio, databases or other copyrighted game content.
 
-The software package does not intentionally contain, provide, host or redistribute:
+Users are responsible for obtaining and using their own legitimate game copies and ensuring that their use of those files complies with applicable laws and the relevant platform and game terms.
 
-- Original GTA VI game executables.
-- Proprietary Rockstar Games source code.
-- Original game assets, textures or models.
-- Original audio, music or voice recordings.
-- Copyrighted game maps or environments.
-- Proprietary game databases.
-- Original game archives or packaged resources.
-- Unauthorized copies of any commercial game content.
+xLarp does not grant users any ownership rights, licenses or permissions to Rockstar Games or Take-Two Interactive intellectual property.
 
-Users are responsible for obtaining their own legitimate game copy through legally authorized channels.
+## 3. Copyright & Intellectual Property
 
-The software is intended to operate using game files independently obtained by the user.
+All third-party software, game content, trademarks, logos, assets and other intellectual property remain the property of their respective owners.
 
-**Downloading Larp does not grant ownership, access rights or a license to GTA VI.**
+The names Grand Theft Auto, GTA, GTA VI, Rockstar Games and Take-Two Interactive are trademarks or registered trademarks of their respective owners.
 
-## 3. Copyright and Intellectual Property
+Nothing in this project or disclaimer is intended to claim ownership of third-party intellectual property.
 
-Grand Theft Auto VI and all associated original intellectual property belong to their respective rights holders, including Rockstar Games and Take-Two Interactive.
+## 4. User Responsibilities
 
-All third-party trademarks, copyrights, logos, game assets and proprietary materials remain the property of their respective owners.
+By using xLarp, you agree that:
 
-This project does not claim ownership of any third-party intellectual property.
-
-The Larp project and its independently developed components are separate from the original game.
-
-No part of this project should be interpreted as transferring, licensing or granting rights to copyrighted Rockstar Games material.
-
-## 4. User Responsibilities and Legal Compliance
-
-By downloading, installing or using this software, you acknowledge that:
-
-1. You are responsible for obtaining your own legitimate copy of any required game software.
-2. You are responsible for complying with applicable copyright laws in your jurisdiction.
-3. You will not use this project to distribute unauthorized copies of copyrighted game files.
-4. You will not redistribute proprietary game assets through this project.
-5. You are responsible for ensuring that your use of the software complies with applicable laws and third-party software licenses.
-6. You understand that compatibility, functionality and performance may vary depending on your hardware, operating system, drivers and game files.
-
-The developers do not authorize copyright infringement, unauthorized redistribution or other unlawful use.
+- You are responsible for ensuring that your use of xLarp complies with applicable laws.
+- You will obtain game files through legitimate means.
+- You will not use xLarp to infringe copyrights or other intellectual property rights.
+- You understand that compatibility software may require technical configuration and troubleshooting.
+- You are responsible for backing up your game files, saves, settings and other important data before making changes.
+- You understand that modifying game files or using unofficial compatibility software may cause unexpected behavior.
 
 ## 5. No Warranty
 
-THIS SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW.
+xLarp is provided **"AS IS" and "AS AVAILABLE"**, without warranties of any kind, to the maximum extent permitted by applicable law.
 
-The developers do not guarantee:
+The developers and contributors make no guarantees regarding:
 
-- Successful game startup.
-- Compatibility with every GPU.
-- Compatibility with every Windows version.
-- Stable performance or frame rates.
-- Successful shader compilation.
-- Complete functionality.
-- Error-free execution.
-- Compatibility with future game updates.
-- Recovery of corrupted game files or saved data.
+- Successful installation or launch.
+- Compatibility with every GPU, CPU, operating system or driver version.
+- Stable performance or consistent frame rates.
+- Correct rendering of every texture, shader, lighting effect or visual feature.
+- Compatibility with future game updates or driver releases.
+- Error-free operation or uninterrupted availability.
+- Preservation of user settings, saves or other data.
 
-Users acknowledge that experimental compatibility software may cause crashes, instability, graphical problems or unexpected behavior.
+Use the software at your own risk.
 
 ## 6. Limitation of Liability
 
-To the maximum extent permitted by applicable law, the developers and contributors shall not be liable for damages arising from the use or inability to use this software, including:
+To the maximum extent permitted by applicable law, the developers, maintainers and contributors shall not be liable for damages arising from the installation, use, inability to use, modification or distribution of xLarp.
 
+This includes, but is not limited to:
+
+- Hardware or software damage.
+- Loss or corruption of game saves, files or settings.
+- System instability, crashes or unexpected shutdowns.
 - Data loss.
-- Corrupted configuration files.
-- Lost saved games.
-- Software crashes.
-- Hardware or driver incompatibilities.
-- Performance degradation.
-- System instability.
-- Loss of access to third-party services.
+- Compatibility failures.
+- Performance issues.
+- Errors caused by third-party software, drivers or user modifications.
 
-Nothing in this notice excludes liability that cannot legally be excluded under applicable law.
+Nothing in this disclaimer excludes or limits liability where such exclusion or limitation is prohibited by applicable law.
 
-Users are encouraged to maintain backups of important files before installing or updating the software.
+## 7. Third-Party Software & Drivers
 
-## 7. Third-Party Software and Drivers
+xLarp may interact with or depend on third-party software, libraries, GPU drivers, compatibility layers and other components.
 
-Larp may interact with or depend on third-party components, including:
+These components remain subject to their own licenses and terms.
 
-- AMD Radeon drivers.
-- NVIDIA graphics drivers.
-- Microsoft Windows components.
-- GPU shader compilation libraries.
-- Graphics compatibility tools.
-- Other independently maintained software.
+The xLarp developers are not responsible for changes, failures, bugs or compatibility problems introduced by third-party software or driver updates.
 
-These components are provided and maintained by their respective developers.
+Users should obtain drivers and supporting software from their respective official sources.
 
-Larp is not responsible for changes, defects, licensing terms or compatibility issues introduced by third-party software.
+## 8. Experimental Software
 
-Users should obtain drivers and supporting components from their official providers.
+xLarp is experimental compatibility software.
 
-## 8. Experimental Software Notice
+Certain features may be incomplete, unstable, unavailable or subject to change between releases.
 
-Some features may be experimental, incomplete or hardware-dependent.
+Shader translation, graphics rendering, memory management, input handling, audio and other compatibility features may behave differently depending on hardware and software configurations.
 
-Shader translation, graphics compatibility, memory allocation and GPU resource handling may produce unexpected results.
+Errors, visual glitches, missing effects, crashes and performance fluctuations may occur.
 
-Error messages and troubleshooting recommendations in this document are provided for informational purposes only. They are not guaranteed solutions.
+Features may be changed, removed or discontinued without prior notice.
 
 ## 9. No Official Rockstar Support
 
-This project does not provide official Rockstar Games technical support.
+xLarp is an independent community project.
 
-Issues involving the original game, Rockstar accounts, official game services, licenses or online functionality should be directed to the appropriate official support channels.
+Rockstar Games and Take-Two Interactive do not provide technical support, warranty services or troubleshooting assistance for xLarp.
 
-## 10. Acceptance of This Notice
+For problems involving xLarp, users should refer to the project's official documentation, release notes and community support channels.
 
-By downloading, installing or using Larp, you acknowledge that you have read and understood this notice.
+## 10. Acceptance of Disclaimer
 
-If you do not agree with these conditions, do not download, install or use the software.
+By downloading, installing, using, modifying or distributing xLarp, you acknowledge that you have read and understood this disclaimer.
+
+If you do not agree with these terms, do not download, install, use or distribute xLarp.
 
 ---
 
-# TROUBLESHOOTING & ERROR REFERENCE
+# 11. TROUBLESHOOTING & COMMON ERRORS
 
-The following table documents known errors, their possible causes and suggested troubleshooting procedures.
+The following information describes possible troubleshooting steps for commonly reported errors.
 
-These solutions are hardware- and version-dependent and are not guaranteed to resolve every occurrence.
+These suggestions are hardware- and configuration-dependent. They are not guaranteed fixes.
 
-| Symptom / Error | Cause & Fix |
-|---|---|
-| **`exit -2005270523`** (`0x887A0005` after loading screen) | **GPU Device Removed.** On NVIDIA, run `& "C:\path\to\Larp\bin\larp.exe" nv-profile --mb 2048` (or `1024`) from **Administrator PowerShell**. On 8–12 GB cards, use `series-s.cmd` and set `stream_budget = 2500` in `options.ini`. |
-| **`exit -1073741819`** (`0xC0000005` on AMD RX 9060 XT / 9070 / 9070 XT) | If the fault is in **`amdxc64.dll`** during shader compilation, update to the newest **Windows AMD** package from the **AMD Radeon [Test]** pre-release and clear `Larp\cache` before relaunching. See [release channels](docs/releases.md#channels). |
-| **`exit -1073740791`** (`WaterTarget: no host copy`) | **Wrong GPU or out of VRAM.** Force `Larp\bin\larp.exe` to **High Performance** in Windows Graphics Settings (particularly useful for laptops/iGPUs), launch `series-s.cmd`, and set `stream_budget = 2000` in `options.ini`.
+###  We created a newer and faster program for this. If you want a quicker one, open LarpControlCenter.exe and do it faster. 
+
+### 11.1 GPU Device Removed
+
+**Error:**
+
+`exit -2005270523`
+
+Often associated with `0x887A0005` after the loading screen.
+
+**Description:**
+
+This error indicates that the GPU device was removed or became unavailable to the application.
+
+**NVIDIA troubleshooting:**
+
+Open PowerShell as Administrator and run the following command, adjusting the path to match your installation:
+
+```powershell
+& "C:\path\to\xLarp\bin\larp.exe" nv-profile --mb 2048
+```
+
+If necessary, try `1024` instead of `2048`.
+
+**For GPUs with 8–12 GB of VRAM:**
+
+- Launch using `series-s.cmd`.
+- Open `options.ini`.
+- Set:
+
+```ini
+stream_budget = 2500
+```
+
+### 11.2 AMD Shader Compilation Crash
+
+**Error:**
+
+`exit -1073741819`
+
+Hexadecimal equivalent: `0xC0000005`.
+
+Reported on AMD RX 9060 XT, RX 9070 and RX 9070 XT GPUs.
+
+**Description:**
+
+If the crash occurs inside `amdxc64.dll` during shader compilation, it may be related to the AMD graphics driver or shader compiler.
+
+**Suggested troubleshooting:**
+
+1. Install the newest applicable Windows AMD driver package from the AMD Radeon [Test] pre-release channel.
+2. Close xLarp.
+3. Clear the `xLarp\cache` directory.
+4. Launch xLarp again.
+
+For release-channel information, consult:
+
+[AMD driver channel documentation](https://github.com/gamingwithhomie/larp/blob/main/docs/releases.md#channels)
+
+Driver availability and compatibility may change over time.
+
+### 11.3 WaterTarget: No Host Copy
+
+**Error:**
+
+`exit -1073740791`
+
+Associated message:
+
+`WaterTarget: no host copy`
+
+**Description:**
+
+This may indicate that the application is using the wrong GPU or that available VRAM is insufficient.
+
+**Suggested troubleshooting:**
+
+1. Open Windows Settings.
+2. Navigate to System → Display → Graphics.
+3. Add or locate `xLarp\bin\larp.exe`.
+4. Set its graphics preference to **High Performance**.
+5. Launch using `series-s.cmd`.
+6. Open `options.ini` and set:
+
+```ini
+stream_budget = 2000
+```
+
+This may be particularly relevant to laptops and systems with integrated and dedicated GPUs.
+
+### 11.4 Missing Texture Database
+
+**Error:**
+
+`exit -2147483645`
+
+Associated crash location:
+
+`+0x3e42541`
+
+Reported after the title screen.
+
+**Description:**
+
+This error may indicate that the required graphics texture database is missing.
+
+**Check the following file:**
+
+```text
+<game_dir>\data\ttdb\graphics\ttdb_graphics.ttpf
+```
+
+Expected file size:
+
+```text
+34,411,776 bytes
+```
+
+Incomplete game dumps may be missing the `graphics` subfolder or its contents.
+
+Verify that the required file exists and is complete.
+
+### 11.5 Custom Output Resolution Assertion
+
+**Error:**
+
+`exit -2147483645`
+
+Associated crash location:
+
+`+0x247af2d`
+
+Reported at:
+
+`System Init, Frame 0`
+
+**Description:**
+
+This error may be caused by an unsupported custom output resolution in older builds.
+
+**For older versions:**
+
+Open `settings.ini` and remove the custom `resolution = ...` entry.
+
+**For newer versions:**
+
+This issue is reported as fixed in version v4 and later.
+
+The following resolutions are supported by the updated legacy UI layout and 2 MiB-aligned UI pool sizing:
+
+- `2560x1440`
+- `1920x1080`
+- `1664x936`
+- `1280x720`
+
+For the latest release, visit:
+
+[ xLarp Releases](https://github.com/gamingwithhomie/larp/releases/latest)
+
+### 11.6 Missing Replacement Shaders
+
+**Error:**
+
+`Error: no replacement shaders: none of these folders exists`
+
+**Description:**
+
+This usually indicates that `larp.exe` was launched outside the complete xLarp package or that required directories are missing.
+
+**Suggested troubleshooting:**
+
+Ensure the executable is located inside:
+
+```text
+xLarp\bin\
+```
+
+The complete package should include the required directories, including:
+
+```text
+shader-replace\
+dlss\
+fsr\
+```
+
+Launch using the appropriate script:
+
+```text
+series-s.cmd
+```
+
+or
+
+```text
+series-x.cmd
+```
+
+Do not move `larp.exe` away from the package's required directory structure.
+
+### 11.7 Keyboard, Mouse or Controller Not Responding
+
+**Description:**
+
+Input devices may not respond immediately during startup.
+
+**Suggested troubleshooting:**
+
+- Wait for the pipeline compilation progress bar to finish.
+- If using a DualSense controller, close Steam and DS4Windows temporarily to prevent controller input conflicts.
+- Try reconnecting the controller after the game has finished initializing.
+
+### 11.8 Missing controls.ini or Save Migration
+
+**Description:**
+
+The `controls.ini` file is optional.
+
+**To create it:**
+
+Copy:
+
+```text
+docs/controls.example.ini
+```
+
+to:
+
+```text
+xLarp\controls.ini
+```
+
+**For save migration:**
+
+Copy both:
+
+```text
+saves\
+storage\
+```
+
+into:
+
+```text
+xLarp\data\7952987A\
+```
+
+For additional instructions, consult:
+
+[Save migration documentation](https://github.com/gamingwithhomie/larp/blob/main/docs/setup-and-quickstart.md#4-migrating-game-saves-darner--victory--foxhound--larp)
+
+### 11.9 Missing Phone Call Voice Audio
+
+**Description:**
+
+Missing voice audio during phone calls was reported as fixed in:
+
+`v2026.12.05-enhanced-v5`
+
+and later versions.
+
+The reported improvements include:
+
+- `DECODE_CONVERT_OPUS` and `CONVERT_PCM` sample-rate conversion through `xapu.dll`.
+- XMA2 overlap carry/resume handling through `acphal.dll`.
+
+Users experiencing this issue should check whether they are running a version containing the relevant fixes.
+
+[Download the latest xLarp release](https://github.com/gamingwithhomie/larp/releases/latest)
+
+---
+
+## 11.10 Troubleshooting Disclaimer
+
+The troubleshooting information above is provided for informational purposes only.
+
+Error codes and their possible causes may vary depending on hardware, drivers, operating system versions, game files and xLarp releases.
+
+The suggested commands and configuration changes should be applied carefully.
+
+Always back up important files before changing settings, clearing caches or modifying the installation.
+
+The developers and contributors do not guarantee that any listed troubleshooting procedure will resolve a particular issue.
+
+---
+
+# 12. CREDITS, CONTRIBUTORS & LICENSE
+
+xLarp builds upon the work of several upstream projects and benefits from the contributions, research, testing and support of the wider community.
+
+We would like to recognize and thank everyone whose work helped make this project possible.
+
+## 12.1 Upstream Foundations
+
+The following projects and their respective contributors provided foundational code, compatibility implementations, technical references and development resources.
+
+- **CNF (`larp` commit `1c2a608`, `GPL-3.0-or-later`)** — Original Larp base preserved untouched on the [`stock-original`](https://github.com/gamingwithhomie/larp/tree/stock-original) branch.
+
+- [**VIctory**](https://github.com/Marvisak/VIctory) by Marvisak and contributors (`GPL-3.0-or-later`).
+
+- [**Darner**](https://github.com/tyr0nsur/Darner) and contributors (`GPL-3.0-or-later`) — Contributions and implementations involving DualSense HID, button prompts, `nv-profile`, HDR10, exposure, AMD `amdxc64` fixes, phone audio, direct mouse camera and Z-ROX controller hold.
+
+- [**XCL**](https://github.com/ivall/xcl) by ivall and contributors (`GPL-2.0-only`) — Used as a behavioral reference.
+
+All upstream projects retain their respective licenses and copyright notices. Their inclusion or use does not imply endorsement of xLarp.
+
+## 12.2 AI-Assisted Development & Tools
+
+**OpenAI Codex** — Used as an AI-assisted development tool for code inspection, technical analysis, debugging assistance, compatibility investigation and targeted code translation.
+
+Codex is a development tool, not an independent project maintainer, human contributor or copyright holder.
+
+All AI-assisted modifications should remain subject to project review, testing and applicable third-party licensing requirements.
+
+OpenAI and Codex are not affiliated with, endorsed by or responsible for the xLarp project.
+
+## 12.3 Community Contributors & Maintainers
+
+Huge thanks to everyone whose pull requests, debugging, DRED/RGD captures, hardware testing, research and technical contributions helped make this fork possible.
+
+### Core Reviewers, GPU, Shaders, Memory & Stability
+
+`@vanya890`, `@ZerefDragnee1l`, `@Kal0s-design`, `@weidana678-star`, `@snakeed`, `@erdtreefaithful`, `@yyc160`, `@kadiratesdev`, `@ambrosia-works`, `@Lakanya`, `@smacket-dev`, `@prikhi`, `@SteamEngineAmur`, `@ExzoTikStyle`, `@unluckiestly`, `@mikakod`, `@az1111mb`, `@HolyRoses`, `@DriifterSelf`, `@Logan1h`, `@iws322112`, `@rtho782`, `@kirksw`, `@talfour`, `@Sans0001010`, `@owsware`, `@Bud-Open`.
+
+Special recognition to **Mitto** for the `drawn-pipelines.txt` hot-PSO residency design.
+
+### AMD RDNA Debugging, Live-Quads Breakthrough & Community Forks
+
+`@Dyll-Dot`, `@Skilletz-ttv`, `@Spo7ty`, `@iceboerg00` (`larp-amd`), `@Bov3rs` (`larp-amd`), `@Zelbrad` (`VIda-LARP`), `@StormicK` (`larp-amd-linux`), and **@MrStuffnStuff** ([`MrStuffnStuff/larp-amd-linux`](https://github.com/MrStuffnStuff/larp-amd-linux)).
+
+### Linux / SteamOS / Proton
+
+`@cadae`, `@r32601366`.
+
+### Controls, Input, Ultrawide, UI & Localisation
+
+`@greedtv92`, `@IndianStalker`, `@Kassadd`, `@860776819`, `@Logard0`, `@Lynat1k`, `@Wraithstalker90`, `@H-Bole`, `@Magn-coder`, `@SheppardX`, `@Omnicrash`, `@compl3xity1337`.
+
+### Fluxer Community Moderators
+
+- **Xinsys** (`Xinsys#6772`)
+- **NotPecunia** (`9soqko#7988`)
+
+We sincerely appreciate the time, effort and knowledge contributed by everyone listed above.
+
+## 12.4 Open-Source License & Compliance
+
+xLarp incorporates or builds upon components distributed under different open-source licenses.
+
+Applicable licensing obligations remain in effect for each component.
+
+In particular:
+
+- CNF, VIctory and Darner are identified as GPL-3.0-or-later projects.
+- XCL is identified as GPL-2.0-only.
+- Modifications and redistributed derivative works must comply with the applicable license terms.
+- Original copyright notices, attribution requirements and license texts must be preserved where required.
+- Third-party dependencies may carry additional licensing obligations.
+
+For the exact licensing terms, consult the original repositories and their respective LICENSE files.
+
+**This credits section does not replace, modify or override any upstream software license.**
+
+## 12.5 Acknowledgment
+
+This project would not exist in its current form without the upstream developers, community contributors, testers, researchers, maintainers and open-source projects acknowledged above.
+
+Thank you to everyone who helped make xLarp possible.
+
+**Built upon open-source work. Improved through community contributions.**
+
+---
+
+## 13. TRADEMARK NOTICE
+
+Grand Theft Auto, GTA, GTA VI, Rockstar Games and Take-Two Interactive are trademarks or registered trademarks of their respective owners.
+
+All other third-party names, trademarks, project names and intellectual property mentioned in this document remain the property of their respective owners.
+
+xLarp is an independent, unofficial community project and is not affiliated with, endorsed by, sponsored by or supported by Rockstar Games or Take-Two Interactive.
+
+**Third-party intellectual property notice:** All trademarks, project names, usernames and associated intellectual property remain the property of their respective owners.
